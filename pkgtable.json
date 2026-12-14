@@ -12,34 +12,6 @@
     "modules": [],
     "core": true
   },
-  "Services": {
-    "name": "Services",
-    "version": "8.0.0",
-    "author": "FerrariForever95",
-    "repository": "core",
-    "branch": "main",
-    "file": "src/compiled/Services.py",
-    "install_path": "/bin/Services",
-    "description": "Serives package for zeno os",
-    "dependencies": [],
-    "modules": [
-      "pystone_lowmem"
-    ],
-    "core": true
-  },
-  "pystone_lowmem": {
-    "name": "pystone_lowmem",
-    "version": "1.0.0",
-    "author": "FerrariForever95",
-    "repository": "core",
-    "branch": "main",
-    "file": "src/pystone_lowmem.py",
-    "install_path": "/bin/pystone_lowmem",
-    "description": "bench mark tester",
-    "dependencies": [],
-    "modules": [],
-    "core": true
-  },
   "Graphics": {
     "name": "Graphics",
     "version": "1.1.3",
@@ -52,54 +24,5 @@
     "dependencies": [],
     "modules": [],
     "core": true
-  },
-  "healthmonitor": {
-    "name": "healthmonitor",
-    "version": "1.0.0",
-    "author": "FerrariForever95",
-    "repository": "core",
-    "branch": "main",
-    "file": "src/healthmonitor.py",
-    "install_path": "/bin/healthmonitor",
-    "description": "healthmonitoring daemon for Zeno OS",
-    "dependencies": [],
-    "modules": [],
-    "core": true
-  },
-  "banner": {
-    "name": "banner",
-    "author": "FerrariForever95",
-    "repository": "banner",
-    "branch": "main",
-    "file": "bin/banner/banner.py",
-    "install_path": "/bin/banner",
-    "version": "1.1.3",
-    "core": false,
-    "dependencies": [],
-    "modules": []
-  },
-  "Wiki": {
-    "name": "Wiki",
-    "author": "FerrariForever95",
-    "repository": "core",
-    "branch": "main",
-    "file": "bin/Wiki/Wiki.py",
-    "install_path": "/bin/Wiki",
-    "version": "1.0.0",
-    "core": false,
-    "dependencies": [],
-    "modules": []
-  },
-  "recovery": {
-    "name": "recovery",
-    "author": "FerrariForever95",
-    "repository": "core",
-    "branch": "main",
-    "file": "bin/recovery/recovery.py",
-    "install_path": "/bin/recovery",
-    "version": "2.34",
-    "core": false,
-    "dependencies": [],
-    "modules": []
   }
 }
